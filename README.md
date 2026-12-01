@@ -20,8 +20,9 @@ Compatible desde Dolibarr 10 hasta la última versión (recomendado 16 o superio
 EasySoft Tech S.L. es partner oficial de DoliCloud y desarrolla módulos para Dolibarr desde
 2019.
 
-La obligación empieza el **1 de enero de 2027** para sociedades y el **1 de julio de 2027**
-para el resto de contribuyentes (Real Decreto-ley 15/2025).
+Sociedades y autónomos tienen que adaptar su sistema **antes del 6 de octubre de 2028**. Lo
+fija el Real Decreto-ley 43/2026, en vigor desde el 26 de noviembre de 2026. A 1 de
+diciembre de 2026, el BOE no ha publicado su convalidación por el Congreso.
 
 Quien lleva los libros registro de IVA por el SII queda fuera de este reglamento (art. 3.3
 del RD 1007/2023): los dos sistemas no se solapan.
@@ -302,5 +303,5 @@ en la huella.
 
 - [Real Decreto 1007/2023](https://www.boe.es/buscar/act.php?id=BOE-A-2023-24840)
 - [Orden HAC/1177/2024](https://www.boe.es/buscar/act.php?id=BOE-A-2024-22138)
-- [Real Decreto-ley 15/2025](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24446) (calendario vigente)
+- [Real Decreto-ley 43/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701) (plazo vigente, pendiente de convalidación)
 - [Sistemas informáticos de facturación — AEAT](https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu.html)
